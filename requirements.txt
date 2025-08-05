@@ -1,0 +1,4 @@
+requests
+mypy
+flake8<6.0.0
+wemake-python-styleguide==0.19.2
